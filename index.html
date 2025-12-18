@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>متجر مسكات ورد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+ 
+<body>
+ 
+
+
+  <div class="wrap">
+
+  <header class="header">
+  <div class="header-container">
+
+    <!-- Auth Links -->
+    <div class="auth-links">
+     <a href="#" onclick="openRegister()">إنشاء حساب</a>
+
+      <!-- نافذة التسجيل -->
+<div class="modal-overlay" id="registerModal">
+    
+    <div class="modal-box">
+
+        <!-- زر الإغلاق -->
+        <span class="modal-close" onclick="closeRegister()">×</span>
+
+        <div class="register-container">
+
+            <!-- القسم الأيسر (الصورة) -->
+            <div class="image-section">
+                <img src="images/rou1.JPG" alt="">
+            </div>
+
+            <!-- القسم الأيمن (النموذج) -->
+            <div class="form-section">
+                <h2>إنشاء حســــاب</h2>
+
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="الاسم الكامل">
+                </div>
+
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="البريد الإلكتروني">
+                </div>
+      
+                     <div class="input-group">
+    <i class="fas fa-phone"></i>
+    <input type="tel" placeholder="رقم الهاتف">
+</div>
+
+
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="كلمة المرور">
+                </div>
+
+                <button class="register-btn">تسجيل</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+     <a href="#" onclick="openLogin()">تسجيل دخول</a>
+
+      <!-- نافذة تسجيل الدخول -->
+<div class="modal-overlay" id="loginModal">
+    
+    <div class="modal-box">
+
+        <!-- زر الإغلاق -->
+        <span class="modal-close" onclick="closeLogin()">×</span>
+
+        <div class="register-container">
+
+            <!-- القسم الأيسر (الصورة) -->
+            <div class="image-section">
+                <img src="images/rou1.JPG" alt="">
+            </div>
+
+            <!-- القسم الأيمن (النموذج) -->
+            <div class="form-section">
+                <h2>تسجيل الدخول</h2>
+
+                <!-- البريد الإلكتروني -->
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="البريد الإلكتروني">
+                </div>
+
+                <!-- كلمة المرور -->
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="كلمة المرور">
+                </div>
+
+                <button class="register-btn">تسجيل الدخول</button>
+
+            
+<div class="extra-links">
+    <div class="forgot-password">
+        <a href="#">هل نسيت كلمة المرور؟</a>
+    </div>
+
+    <div class="no-account">
+        ليس لديك حساب؟ 
+        <a href="#" onclick="openRegister()">إنشاء حساب</a>
+    </div>
+</div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    </div>
+
+    <!-- Icons -->
+    <div class="header-icons">
+<a href="#cart">
+  <i class="fa-solid fa-cart-shopping"></i>
+</a>
+      <a href="#favorites"><i class=" fa-solid  fa-heart"></i></a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#shop">المتجر</a>
+      <a href="#about">نبذة عنا</a>
+      <a href="#worktime">مواقيت العمل</a>
+       <!-- رابط فتح صفحة التواصل -->
+<a href="#support" id="openSupport">التواصل</a>
+
+<!-- Overlay -->
+<div class="support-overlay" id="supportOverlay">
+  <div class="support-box">
+
+    <!-- Header -->
+    <div class="support-header">
+      <div class="brand-logo">
+  <img src="images/logoRoubey.png" alt="Roubey Store">
+</div>
+
+      <h2>تواصل معنا</h2>
+      <button class="close-support" id="closeSupport">&times;</button>
+    </div>
+
+    <div class="support-content">
+      <!-- جهة اليمين: النموذج -->
+      <div class="support-form">
+        <div class="input-group">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" placeholder="الاسم">
+        </div>
+        <div class="input-group">
+          <i class="fa-solid fa-envelope"></i>
+          <input type="email" placeholder="البريد الالكتروني">
+        </div>
+        <div class="input-group">
+          <i class="fa-solid fa-message"></i>
+          <textarea placeholder="اكتب رسالتك هنا..."></textarea>
+        </div>
+        <button class="send-support">إرسال</button>
+      </div>
+
+      <!-- جهة اليسار: معلومات الاتصال -->
+      <div class="support-info">
+ <div class="map animated-map">
+  <span class="map-pin"></span>
+  <img src="images/maap.jpg" alt="خريطة المتجر">
+</div>
+
+        <div class="contact-details">
+          <p><i class="fa-brands fa-whatsapp"></i> +218 9200000</p>
+          <p><i class="fa-solid fa-location-dot"></i> طرابلس، ليبيا</p>
+          <p><i class="fa-solid fa-envelope"></i> info@roubeystore.com</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      
+
+
+       
+    </nav>
+
+    <!-- Logo Box (Brand FIRST then Logo LAST LEFT SIDE) -->
+    <div class="logo-box">
+      <span class="brand">Roubey Store</span>
+      <img src="images/logoRoubey.png" alt="Logo">
+    </div>
+
+  </div>
+</header>
+
+
+    <!-- Hero Section -->
+   <section class="hero" id="home">
+
+  <img src="images/rou2.JPG" alt="صورة ورود كبيرة" />
+  <div class="hero-text">
+
+    <h4 id="autoText"> 
+</h4>
+        <a href="#productGrid" class="shop-now-btn">تسوقي الآن</a>
+
+  </div>
+</section>
+
+    <!-- Controls -->
+    <div class="controls" id="shop">
+      <div>
+        <label>فرز:</label>
+        <select id="sort">
+          <option value="pop">الأكثر شعبية</option>
+          <option value="new">الأحدث</option>
+          <option value="price-asc">السعر: من الأقل</option>
+          <option value="price-desc">السعر: من الأعلى</option>
+        </select>
+      </div>
+      <div><strong id="resultsCount"></strong>النتائج: 0</div>
+
+      
+    </div>
+
+
+<!-- Products Grid -->
+<section class="grid" id="productGrid">
+  <div class="product-card">
+    <img src="images/w11.jpg" alt="منتج 1">
+    <h3 class="product-name">مسكة الكرستال</h3>
+    <p class="product-price"><strong>200 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+ <div class="product-buttons">
+   
+<!-- زر عرض التفاصيل -->
+<button class="details-btn" id="openDetails">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+
+  </div>
+
+  <div class="product-card">
+    <img src="images/w7.jpg" alt="منتج 2">
+    <h3 class="product-name">مسكة قطرات الندى</h3>
+   <p class="product-price"><strong>170 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+       <button class="fav-btn already"><i class="fas fa-heart"></i></button>
+
+        <button class="fav-btn already"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+  <div class="product-card">
+    <img src="images/w6.jpg" alt="منتج 3">
+    <h3 class="product-name">مسكة زهور العشق</h3>
+  <p class="product-price"><strong>190 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+    </div>
+  <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+
+
+    </div>
+</div>
+  </div>
+
+   <div class="product-card">
+    <img src="images/w13.jpg" alt="منتج 4">
+    <h3 class="product-name">مسكة زهور الفرح</h3>
+    <p class="product-price"><strong>185 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+   <div class="product-card">
+    <img src="images/w10.jpg" alt="منتج 5">
+    <h3 class="product-name">مسكة قوس قزح البتلات </h3>
+    <p class="product-price"><strong>195 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+   <div class="product-card">
+    <img src="images/w4.PNG" alt="منتج 6">
+    <h3 class="product-name">مسكة لؤلؤة البساتين </h3>
+    <p class="product-price"><strong>175 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+   <div class="product-card">
+    <img src="images/w9.jpg" alt="منتج 7">
+    <h3 class="product-name">مسكة همس البتلات</h3>
+    <p class="product-price"><strong>165 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+   <div class="product-card">
+    <img src="images/w22.jpg" alt="منتج 8">
+    <h3 class="product-name">مسكة ضحكة وردية </h3>
+    <p class="product-price"><strong>210 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  
+   <div class="product-card">
+    <img src="images/w15.jpg" alt="منتج 9">
+    <h3 class="product-name">مسكة نسيم الورد</h3>
+    <p class="product-price"><strong>190 د.ل</strong></p>
+
+    <div class="product-rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+      <i class="far fa-star"></i>
+    </div>
+   <div class="product-buttons">
+    <button class="details-btn">عرض التفاصيل</button>
+
+    <div class="icon-buttons">
+        <button class="fav-btn"><i class="fas fa-heart"></i></button>
+        <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+    </div>
+</div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج عمودي -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي أغمق بدرجة -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#pinkWaveGradient)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+</section>
+
+
+   
+<section class="about-section" id="about">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج وردي عمودي -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#pinkWaveGradient)"
+    transform="translate(0,320) scale(1,-1)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+  <div class="about-container">
+
+    <h2 class="about-title">نبذة عنا</h2>
+
+    <div class="about-box">
+      <p class="about-text">
+        في <span class="brand">Roubey Store</span> نؤمن بأن لمسة الجمال تبدأ من التفاصيل الصغيرة.  
+        يعمل فريقنا بشغف وإبداع ليقدّم لكم تجربة مميزة تعبّر عن ذوقكم الرفيع.
+      </p>
+      
+    </div>
+
+    <div class="team-wrapper">
+
+      <div class="team-card">
+        <img src="images/asma.jpg" alt="Ruby">
+        <h3>روبي</h3>
+        <p class="role">مصممة مسكات الورد </p>
+        <p class="desc">تبتكر تصاميم راقية  بذوق وأناقة لتصل بأجمل صورة.</p>
+      </div>
+
+      <div class="team-card">
+        <img src="images/ahmed.jpg" alt="Ahmed">
+        <h3>أحمد</h3>
+        <p class="role">الدعم الفني وخدمة العملاء</p>
+        <p class="desc">يوفّر حلولًا سريعة واحترافية لضمان تجربة سلسة لكل عميل.</p>
+      </div>
+
+      <div class="team-card">
+        <img src="images/roubey.jpg" alt="Asmaa">
+        <h3>أسماء</h3>
+        <p class="role">إدارة وسائل التواصل والمحتوى</p>
+        <p class="desc">تبتكر محتوى جذاب وتدير المنصات لتعكس هوية المتجر بأفضل صورة.</p>
+      </div>
+
+    </div>
+
+  </div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج عمودي -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي أغمق بدرجة -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#pinkWaveGradient)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+
+</section>
+
+<section class="worktime-section" id="worktime">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج وردي عمودي (فاتح فوق → غامق تحت) -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً (TOP) -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي غامق (BOTTOM) -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- موجة مقلوبة عمودياً -->
+  <path
+    fill="url(#pinkWaveGradient)"
+    transform="translate(0,320) scale(1,-1)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+
+  <p class="worktime-text">يسعدنا خِدمتكم خلال الأوقات التالية </p>
+
+  <div class="worktime-grid">
+
+    <!-- بطاقة أيام العمل -->
+    <div class="work-card big-card">
+      
+      <div class="icon-circle">
+        <i class="fa-regular fa-clock"></i>
+      </div>
+      <h3>أيام العمل</h3>
+
+      <ul class="work-days">
+        <li>السبت – الخميس</li>
+        <li>من 9:00 صباحًا إلى 8:00 مساءً</li>
+      </ul>
+    </div>
+
+    <!-- بطاقة يوم الجمعة -->
+    <div class="work-card closed-card">
+      <div class="icon-circle">
+        <i class="fa-solid fa-lock"></i>
+      </div>
+      <h3>يوم الجمعة</h3>
+      <p>إجازة</p>
+    </div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج عمودي -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي أغمق بدرجة -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#pinkWaveGradient)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+</section>
+<!-- =====================
+        FOOTER
+===================== -->
+<footer>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج وردي عمودي (فاتح فوق → غامق تحت) -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً (TOP) -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي غامق (BOTTOM) -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- موجة مقلوبة عمودياً -->
+  <path
+    fill="url(#pinkWaveGradient)"
+    transform="translate(0,320) scale(1,-1)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+
+  <!-- محتوى الفوتر -->
+  <div class="footer-content">
+    <!-- شعار المتجر -->
+    <div class="footer-logo">
+      <h2>Roubey Store</h2>
+      <p>متجر مسكات الورود المبتكرة للعرائس</p>
+    </div>
+
+    <!-- معلومات الاتصال -->
+    <div class="footer-info">
+      <h3>تواصل معنا</h3>
+      <p><i class="fas fa-phone-alt"></i> +218 92 000 0000</p>
+      <p><i class="fas fa-envelope"></i> info@Roubey.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> طرابلس، ليبيا</p>
+    </div>
+
+    <!-- أيقونات السوشيال -->
+    <div class="footer-social">
+      <h3>تابعنا</h3>
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <!-- حقوق الطبع -->
+  <div class="footer-bottom">
+    <p>صنع بواسطة <span>روبي</span> &copy; 2025</p>
+  </div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <defs>
+    <!-- تدرج عمودي -->
+    <linearGradient id="pinkWaveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <!-- وردي فاتح جداً -->
+      <stop offset="0%" stop-color="#F9B5D0" stop-opacity="0.6"/>
+      
+      <!-- وردي متوسط -->
+      <stop offset="50%" stop-color="#E86FA8" stop-opacity="0.6"/>
+      
+      <!-- وردي أغمق بدرجة -->
+      <stop offset="100%" stop-color="#C9357F" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#pinkWaveGradient)"
+    d="M0,160L30,144C60,128,120,96,180,101.3C240,107,300,149,360,154.7C420,160,480,128,540,101.3C600,75,660,53,720,58.7C780,64,840,96,900,138.7C960,181,1020,235,1080,213.3C1140,192,1200,96,1260,74.7C1320,53,1380,107,1410,133.3L1440,160L1440,320L0,320Z"
+  />
+</svg>
+
+</footer>
+
+<!-- Overlay -->
+<div class="details-overlay" id="detailsOverlay">
+  <div class="details-box">
+    <!-- Header -->
+    <div class="details-header">
+      <h2>مسكة الكرستال</h2>
+      <button class="close-details" id="closeDetails">&times;</button>
+    </div>
+
+    <!-- Content -->
+    <div class="details-content">
+      <!-- صورة المنتج -->
+      <div class="product-image">
+        <img src="images/w11.jpg" alt="مسكة ورد">
+      </div>
+
+      <!-- معلومات المنتج -->
+      <div class="product-info">
+        <p class="desc">
+          مسكة ورد  أنيقة مصممة خصيصًا للعرائس الباحثات عن الجمال الهادئ
+          واللمسة الرومانسية الراقية.
+        </p>
+        <ul class="features">
+          <li><i class="fa-solid fa-seedling"></i> عدد الوردات: 21 وردة</li>
+          <li><i class="fa-solid fa-earth-europe"></i> الاستيراد: هولندا</li>
+          <li><i class="fa-solid fa-palette"></i> اللون: أبيض</li>
+          <li><i class="fa-solid fa-leaf"></i> النوع: ورد طبيعي </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- التعليقات -->
+    <div class="comments" id="comments"></div>
+
+    <!-- إضافة تعليق -->
+    <div class="add-comment">
+      <input type="text" id="commentName" placeholder="اسمك..." />
+      <textarea id="commentText" placeholder="اكتبي رأيك عن المسكة..."></textarea>
+
+      <div class="comment-actions">
+        <div class="rate" id="rateStars">
+          <i class="fa-regular fa-star" data-value="1"></i>
+          <i class="fa-regular fa-star" data-value="2"></i>
+          <i class="fa-regular fa-star" data-value="3"></i>
+          <i class="fa-regular fa-star" data-value="4"></i>
+          <i class="fa-regular fa-star" data-value="5"></i>
+        </div>
+        <button class="send-comment" id="sendComment">إرسال</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- نافذة إضافة للمفضلة -->
+<div class="fav-toast" id="favToast">
+  <div class="fav-toast-content">
+    <div class="check-anim">
+      <i class="fa-solid fa-heart"></i>
+    </div>
+    <p>تمت إضافة المسكة إلى المفضلة بنجاح</p>
+  </div>
+</div>
+
+<!-- نافذة إضافة إلى السلة -->
+<div class="cart-toast" id="cartToast">
+  <div class="cart-toast-content">
+    <div class="cart-anim">
+      <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+    <p>تمت إضافة المسكة إلى السلة بنجاح</p>
+  </div>
+</div>
+
+<!-- نافذة خطأ / موجود مسبقًا -->
+<div class="error-toast" id="errorToast">
+  <div class="error-toast-content">
+    <div class="error-anim">
+      <i class="fa-solid fa-circle-xmark"></i>
+    </div>
+    <p>هذه المسكة موجودة بالفعل</p>
+  </div>
+</div>
+
+<!-- Floating Buttons -->
+<div class="floating-actions">
+
+  <!-- Scroll Button -->
+  <button class="float-btn scroll-btn" id="scrollBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Music Button -->
+  <button class="float-btn music-btn" id="musicBtn">
+    <i class="fa-solid fa-music"></i>
+  </button>
+
+</div>
+
+<!-- Audio -->
+<audio id="bgMusic" loop>
+  <source  src="images/Childhood(chosic.com).mp3" type="audio/mpeg">
+</audio>
+
+
+
+
+<script>
+const text ="من الوردة الأولى إلى الأخيرة، نحن نهتم بكل تفصيلة لتكون لحظاتك ساحرة ومميزة.";
+const autoText = document.getElementById("autoText");
+let index = 0;
+let forward = true; // للتحكم بالكتابة والحذف
+
+function typeWriter() {
+  if (forward) {
+    autoText.innerHTML += text.charAt(index);
+    index++;
+    if (index === text.length) {
+      forward = false;
+      setTimeout(typeWriter, 1500); // انتظر قبل البدء بالحذف
+      return;
+    }
+  } else {
+    autoText.innerHTML = text.substring(0, index - 1);
+    index--;
+    if (index === 0) {
+      forward = true;
+      setTimeout(typeWriter, 500); // انتظر قبل البدء بالكتابة من جديد
+      return;
+    }
+  }
+  setTimeout(typeWriter, 100);
+}
+
+window.onload = typeWriter;
+</script>
+
+
+<script>
+  // دالة فتح النافذة
+  function openRegister() {
+    document.getElementById("registerModal").style.display = "flex";
+  }
+
+  // دالة إغلاق النافذة
+  function closeRegister() {
+    document.getElementById("registerModal").style.display = "none";
+  }
+
+  // إغلاق عند الضغط خارج الصندوق
+  window.addEventListener('click', function(e) {
+    const modal = document.getElementById("registerModal");
+    if (e.target === modal) {
+      closeRegister();
+    }
+  });
+</script>
+<script>
+  // فتح نافذة التسجيل
+  function openRegister() {
+    document.getElementById("registerModal").style.display = "flex";
+    document.getElementById("loginModal").style.display = "none"; // إخفاء نافذة الدخول إذا كانت مفتوحة
+  }
+
+  // إغلاق نافذة التسجيل
+  function closeRegister() {
+    document.getElementById("registerModal").style.display = "none";
+  }
+
+  // فتح نافذة تسجيل الدخول
+  function openLogin() {
+    document.getElementById("loginModal").style.display = "flex";
+    document.getElementById("registerModal").style.display = "none"; // إخفاء نافذة التسجيل
+  }
+
+  // إغلاق نافذة تسجيل الدخول
+  function closeLogin() {
+    document.getElementById("loginModal").style.display = "none";
+  }
+
+  // إغلاق عند الضغط خارج أي نافذة
+  window.addEventListener('click', function(e) {
+    if(e.target.id === "registerModal") closeRegister();
+    if(e.target.id === "loginModal") closeLogin();
+  });
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const openCart = document.getElementById("openCart");
+  const closeCart = document.getElementById("closeCart");
+  const overlay = document.getElementById("cartOverlay");
+
+  if (!openCart || !overlay) {
+    console.log("Cart elements not found");
+    return;
+  }
+
+  openCart.addEventListener("click", function () {
+    overlay.style.display = "flex";
+  });
+
+  closeCart.addEventListener("click", function () {
+    overlay.style.display = "none";
+  });
+
+  overlay.addEventListener("click", function (e) {
+    if (e.target === overlay) {
+      overlay.style.display = "none";
+    }
+  });
+
+});
+</script>
+
+<script src="main.js"></script>
+</body>
+</html>
